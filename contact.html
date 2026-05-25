@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Bookings | Hotel Sunset Orchha</title>
+    <meta name="description" content="Get in touch with Hotel Sunset in Orchha. Submit booking inquiries, find our location behind the Ram Raja Temple, and view contact info.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Leaflet.js Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="contactCustomCursor"></div>
+    <div class="custom-cursor-outline" id="contactCustomCursorOutline"></div>
+
+    <!-- Transition Screen Overlay -->
+    <div class="transition-overlay" id="contactTransitionOverlay"></div>
+
+    <!-- Header Navigation -->
+    <header id="contactHeader">
+        <a href="index.html" class="logo" id="contactLogoLink">Sunset</a>
+        <nav id="contactNavigation">
+            <ul class="nav-links" id="contactNavLinks">
+                <li><a href="index.html" id="contactNavHome">Home</a></li>
+                <li><a href="rooms.html" id="contactNavRooms">Rooms</a></li>
+                <li><a href="dining.html" id="contactNavDining">Dining</a></li>
+                <li><a href="gallery.html" id="contactNavGallery">Gallery</a></li>
+                <li><a href="contact.html" class="active" id="contactNavContact">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="mobile-nav-toggle" aria-label="Toggle menu" id="contactMobileToggle">
+            <span class="burger-line" id="contactBurgerLine1"></span>
+            <span class="burger-line" id="contactBurgerLine2"></span>
+            <span class="burger-line" id="contactBurgerLine3"></span>
+        </button>
+    </header>
+
+    <!-- Main Content -->
+    <main id="contactMain">
+        
+        <!-- Header Banner Section -->
+        <section class="section-dark" style="padding-top: 12rem; padding-bottom: 6rem; background-image: linear-gradient(to bottom, rgba(13,13,13,0.8), rgba(13,13,13,0.95)), url('assets/images/hotel_sunset_real_1.jpg'); background-size: cover; background-position: center;" id="contactHeroSection">
+            <div class="container" id="contactHeroContainer">
+                <div class="section-header reveal" id="contactHeroHeader" style="margin-bottom: 0;">
+                    <span class="section-subtitle" id="contactHeroSub">Reservations & Location</span>
+                    <h1 class="section-title" id="contactHeroTitle" style="font-size: 4rem;">Get In Touch</h1>
+                </div>
+            </div>
+        </section>
+
+        <!-- Form and details section -->
+        <section class="section-light" id="contactFormSection">
+            <div class="container" id="contactFormContainer">
+                <div class="contact-layout" id="contactLayoutContainer">
+                    
+                    <!-- Form Column -->
+                    <div class="contact-form-container reveal" id="formColumn">
+                        <h2 style="font-family: var(--font-heading); font-size: 2.2rem; margin-bottom: 2.5rem;" id="formTitle">Booking & Inquiry Form</h2>
+                        <form class="contact-form" id="bookingInquiryForm">
+                            
+                            <div class="form-group" id="groupName">
+                                <input type="text" class="form-control" placeholder=" " required id="inputName">
+                                <label class="form-label" for="inputName">Full Name</label>
+                            </div>
+
+                            <div class="form-group-row" id="rowEmailPhone">
+                                <div class="form-group" id="groupEmail">
+                                    <input type="email" class="form-control" placeholder=" " required id="inputEmail">
+                                    <label class="form-label" for="inputEmail">Email Address</label>
+                                </div>
+                                <div class="form-group" id="groupPhone">
+                                    <input type="tel" class="form-control" placeholder=" " required id="inputPhone">
+                                    <label class="form-label" for="inputPhone">Phone Number</label>
+                                </div>
+                            </div>
+
+                            <div class="form-group-row" id="rowDates">
+                                <div class="form-group" id="groupCheckIn">
+                                    <input type="date" class="form-control" placeholder=" " required id="inputCheckIn">
+                                    <label class="form-label" for="inputCheckIn" style="top: -1.2rem; font-size: 0.7rem; color: var(--color-gold);">Check-In Date</label>
+                                </div>
+                                <div class="form-group" id="groupCheckOut">
+                                    <input type="date" class="form-control" placeholder=" " required id="inputCheckOut">
+                                    <label class="form-label" for="inputCheckOut" style="top: -1.2rem; font-size: 0.7rem; color: var(--color-gold);">Check-Out Date</label>
+                                </div>
+                            </div>
+
+                            <div class="form-group-row" id="rowRoomsGuests">
+                                <div class="form-group" id="groupRoomPref">
+                                    <select class="form-control" required id="selectRoomPref" style="background: transparent;">
+                                        <option value="" disabled selected style="background-color: var(--bg-card-light); color: var(--text-dark);">Select Accommodation</option>
+                                        <option value="deluxe" style="background-color: var(--bg-card-light); color: var(--text-dark);">Deluxe AC Room (INR 2,800/night)</option>
+                                        <option value="heritage" style="background-color: var(--bg-card-light); color: var(--text-dark);">Luxury Heritage Suite (INR 3,800/night)</option>
+                                        <option value="family" style="background-color: var(--bg-card-light); color: var(--text-dark);">Spacious Family Suite (INR 4,500/night)</option>
+                                    </select>
+                                    <label class="form-label" for="selectRoomPref" style="top: -1.2rem; font-size: 0.7rem; color: var(--color-gold);">Accommodation Preference</label>
+                                </div>
+                                <div class="form-group" id="groupGuests">
+                                    <select class="form-control" required id="selectGuests" style="background: transparent;">
+                                        <option value="" disabled selected style="background-color: var(--bg-card-light); color: var(--text-dark);">Number of Guests</option>
+                                        <option value="1" style="background-color: var(--bg-card-light); color: var(--text-dark);">1 Guest</option>
+                                        <option value="2" style="background-color: var(--bg-card-light); color: var(--text-dark);">2 Guests</option>
+                                        <option value="3" style="background-color: var(--bg-card-light); color: var(--text-dark);">3 Guests</option>
+                                        <option value="4" style="background-color: var(--bg-card-light); color: var(--text-dark);">4 Guests</option>
+                                        <option value="5+" style="background-color: var(--bg-card-light); color: var(--text-dark);">5+ Guests</option>
+                                    </select>
+                                    <label class="form-label" for="selectGuests" style="top: -1.2rem; font-size: 0.7rem; color: var(--color-gold);">Total Occupants</label>
+                                </div>
+                            </div>
+
+                            <div class="form-group" id="groupMessage">
+                                <textarea class="form-control" rows="4" placeholder=" " id="inputMessage" style="resize: none;"></textarea>
+                                <label class="form-label" for="inputMessage">Special Requests / Message</label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary" style="width: 100%; text-align: center;" id="formSubmitButton">Send Inquiry</button>
+
+                        </form>
+                    </div>
+
+                    <!-- Details Column -->
+                    <div class="contact-info-col reveal reveal-delay-1" id="infoColumn">
+                        <div id="infoBlock">
+                            <div class="info-item" id="infoAddress">
+                                <span class="info-label" id="labelAddress">Our Sanctuary</span>
+                                <p class="info-value" id="valueAddress" style="font-size: 1.4rem;">
+                                    Behind Ram Raja Temple,<br>
+                                    Near Lakshmi Temple Road,<br>
+                                    Orchha, Madhya Pradesh 472246
+                                </p>
+                            </div>
+
+                            <div class="info-item" id="infoPhone">
+                                <span class="info-label" id="labelPhone">Inquiries & Bookings</span>
+                                <p class="info-value" id="valuePhone">
+                                    <a href="tel:08069266023" id="phoneCallLink" style="color: var(--color-gold);">08069266023</a>
+                                </p>
+                            </div>
+
+                            <div class="info-item" id="infoEmail">
+                                <span class="info-label" id="labelEmail">Electronic Mail</span>
+                                <p class="info-value" id="valueEmail" style="font-size: 1.4rem;">
+                                    <a href="mailto:info@hotelsunsetorchha.com" id="emailSendLink">info@hotelsunsetorchha.com</a>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div id="additionalInfoBlock" style="border-top: 1px solid rgba(0,0,0,0.08); padding-top: 2rem;">
+                            <span class="info-label" id="labelPolicies">Important Notes</span>
+                            <p style="font-size: 0.85rem; color: var(--text-muted-dark); line-height: 1.7;" id="valuePolicies">
+                                Standard Check-In: 12:00 PM<br>
+                                Standard Check-Out: 11:00 AM<br>
+                                Complimentary breakfast is included for all direct room bookings. For large groups or wedding celebrations, please email us directly.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Interactive Leaflet Map -->
+                <div class="reveal reveal-delay-2" id="mapWrapper">
+                    <h3 style="font-family: var(--font-heading); font-size: 2rem; margin-top: 6rem; text-align: center;" id="mapTitle">Find Us in Orchha</h3>
+                    <div class="map-container" id="leafletMap"></div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contactFooter">
+        <div class="container" id="contactFooterContainer">
+            <div class="footer-top" id="contactFooterTop">
+                <div class="footer-col-brand" id="contactFooterBrand">
+                    <div class="footer-logo" id="contactFooterLogo">Sunset</div>
+                    <p class="footer-tagline" id="contactFooterTagline">
+                        A serene sanctuary of comfort, heritage, and genuine hospitality in the heart of Orchha.
+                    </p>
+                </div>
+                <div class="footer-col-links" id="contactFooterLinks">
+                    <h4 class="footer-col-title" id="contactFooterLinksTitle">Explore</h4>
+                    <ul class="footer-links-list" id="contactFooterLinksList">
+                        <li><a href="index.html" id="contactFooterHomeLink">Home</a></li>
+                        <li><a href="rooms.html" id="contactFooterRoomsLink">Rooms & Suites</a></li>
+                        <li><a href="dining.html" id="contactFooterDiningLink">Rooftop Dining</a></li>
+                        <li><a href="gallery.html" id="contactFooterGalleryLink">Gallery</a></li>
+                        <li><a href="contact.html" id="contactFooterContactLink">Contact & Bookings</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col-links" id="contactFooterContact">
+                    <h4 class="footer-col-title" id="contactFooterContactTitle">Location</h4>
+                    <ul class="footer-links-list" id="contactFooterContactList">
+                        <li id="contactFooterAddress">Behind Ram Raja Temple,<br>Orchha, Madhya Pradesh, 472246</li>
+                        <li><a href="tel:08069266023" id="contactFooterPhone">Tel: 08069266023</a></li>
+                        <li><a href="mailto:info@hotelsunsetorchha.com" id="contactFooterEmail">info@hotelsunsetorchha.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom" id="contactFooterBottom">
+                <p id="contactFooterCopyright">&copy; 2026 Hotel Sunset Orchha. All rights reserved.</p>
+                <p id="contactFooterDesigner">Designed in the Spirit of Hirsch Bedner Associates</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Leaflet JS Map Script -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="main.js"></script>
+    
+    <!-- Initialize Leaflet Map styled with CartoDB Dark Tiles -->
+    <script id="leafletInitScript">
+        document.addEventListener('DOMContentLoaded', () => {
+            const mapContainer = document.getElementById('leafletMap');
+            if (mapContainer) {
+                // Hotel Sunset coords: 25.3518, 78.6361
+                const hotelCoords = [25.3518, 78.6361];
+                const map = L.map('leafletMap', {
+                    scrollWheelZoom: false // Prevent scroll interference
+                }).setView(hotelCoords, 16);
+
+                // Check theme of body to toggle tiles (Dark tiles for dark theme, Standard osm tiles for light theme)
+                const isLightTheme = document.body.classList.contains('light-theme');
+                const tileUrl = isLightTheme 
+                    ? 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png'
+                    : 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png';
+                
+                const attribution = isLightTheme
+                    ? '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+                    : '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>';
+
+                L.tileLayer(tileUrl, {
+                    attribution: attribution,
+                    maxZoom: 19
+                }).addTo(map);
+
+                // Custom marker icon (gold style)
+                const goldIcon = L.divIcon({
+                    className: 'custom-map-marker',
+                    html: `<div style="width: 20px; height: 20px; background-color: #c5a880; border: 2px solid #ffffff; border-radius: 50%; box-shadow: 0 0 10px rgba(0,0,0,0.5);"></div>`,
+                    iconSize: [20, 20],
+                    iconAnchor: [10, 10]
+                });
+
+                // Add marker
+                L.marker(hotelCoords, { icon: goldIcon }).addTo(map)
+                    .bindPopup(`<div style="font-family: 'Cormorant Garamond', serif; font-size: 1.25rem; font-weight: 500; color: #1a1a1a; text-align: center;">Hotel Sunset Orchha<br><span style="font-family: 'Inter', sans-serif; font-size: 0.75rem; color: #666666;">Behind Ram Raja Temple</span></div>`)
+                    .openPopup();
+            }
+        });
+    </script>
+</body>
+</html>

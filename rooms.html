@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms & Suites | Hotel Sunset Orchha</title>
+    <meta name="description" content="Discover our luxury heritage accommodations in Orchha. Featuring air-conditioned rooms, modern amenities, traditional decor, and stunning views of the Ram Raja Temple.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="roomsCustomCursor"></div>
+    <div class="custom-cursor-outline" id="roomsCustomCursorOutline"></div>
+
+    <!-- Transition Screen Overlay -->
+    <div class="transition-overlay" id="roomsTransitionOverlay"></div>
+
+    <!-- Header Navigation -->
+    <header id="roomsHeader">
+        <a href="index.html" class="logo" id="roomsLogoLink">Sunset</a>
+        <nav id="roomsNavigation">
+            <ul class="nav-links" id="roomsNavLinks">
+                <li><a href="index.html" id="roomsNavHome">Home</a></li>
+                <li><a href="rooms.html" class="active" id="roomsNavRooms">Rooms</a></li>
+                <li><a href="dining.html" id="roomsNavDining">Dining</a></li>
+                <li><a href="gallery.html" id="roomsNavGallery">Gallery</a></li>
+                <li><a href="contact.html" id="roomsNavContact">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="mobile-nav-toggle" aria-label="Toggle menu" id="roomsMobileToggle">
+            <span class="burger-line" id="roomsBurgerLine1"></span>
+            <span class="burger-line" id="roomsBurgerLine2"></span>
+            <span class="burger-line" id="roomsBurgerLine3"></span>
+        </button>
+    </header>
+
+    <!-- Main Content -->
+    <main id="roomsMain">
+        
+        <!-- Header Banner Section -->
+        <section class="section-dark" style="padding-top: 12rem; padding-bottom: 6rem; background-image: linear-gradient(to bottom, rgba(13,13,13,0.8), rgba(13,13,13,0.95)), url('assets/images/hotel_sunset_real_2.jpg'); background-size: cover; background-position: center;" id="roomsHeroSection">
+            <div class="container" id="roomsHeroContainer">
+                <div class="section-header reveal" id="roomsHeroHeader" style="margin-bottom: 0;">
+                    <span class="section-subtitle" id="roomsHeroSub">Sanctuaries</span>
+                    <h1 class="section-title" id="roomsHeroTitle" style="font-size: 4rem;">Rooms & Suites</h1>
+                </div>
+            </div>
+        </section>
+
+        <!-- Room Listing section -->
+        <section class="section-light" id="roomListSection">
+            <div class="container" id="roomListContainer">
+                <div class="showcase-block" id="roomListBlock">
+                    
+                    <!-- Room 1: Deluxe AC Room -->
+                    <div class="showcase-row reveal" id="roomRow1">
+                        <div class="showcase-media" id="roomMedia1" style="aspect-ratio: 4/3;">
+                            <img src="assets/images/hotel_sunset_real_3.jpg" alt="Deluxe Air Conditioned Double Room interior at Hotel Sunset Orchha" id="roomImg1">
+                        </div>
+                        <div class="showcase-text" id="roomText1">
+                            <span class="showcase-tag" id="roomTag1">Deluxe Comfort</span>
+                            <h2 class="showcase-h3" id="roomH3_1" style="font-size: 2.4rem; margin-bottom: 1.5rem;">Deluxe AC Room</h2>
+                            <p class="showcase-p" id="roomP1" style="margin-bottom: 1.5rem;">
+                                Designed for contemporary elegance and restfulness. Our Deluxe AC Rooms are equipped with comfortable double bedding, individually controlled air conditioning, workspace, high-definition satellite TV, and modern attached washrooms with 24-hour hot water supplies.
+                            </p>
+                            
+                            <ul style="list-style: none; margin-bottom: 2rem; display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; font-size: 0.85rem;" id="roomAmenities1">
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: var(--color-gold);">&#10003;</span> Air Conditioning</li>
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: var(--color-gold);">&#10003;</span> King Double Bed</li>
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: var(--color-gold);">&#10003;</span> High-speed Free Wi-Fi</li>
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: var(--color-gold);">&#10003;</span> Attached modern bath</li>
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: var(--color-gold);">&#10003;</span> 24h Hot & Cold water</li>
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: var(--color-gold);">&#10003;</span> Private parking space</li>
+                            </ul>
+                            
+                            <div style="display: flex; align-items: center; justify-content: space-between; border-top: 1px solid rgba(0,0,0,0.08); padding-top: 1.5rem;" id="roomBooking1">
+                                <span style="font-family: var(--font-heading); font-size: 1.6rem; color: var(--color-gold);" id="roomPrice1">INR 2,800 <span style="font-size: 0.85rem; font-family: var(--font-body); color: var(--text-muted-dark);">/ night</span></span>
+                                <a href="contact.html" class="btn btn-primary" id="roomBtn1">Reserve Room</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Room 2: Luxury Heritage Suite -->
+                    <div class="showcase-row reverse reveal" id="roomRow2">
+                        <div class="showcase-media" id="roomMedia2" style="aspect-ratio: 4/3;">
+                            <img src="assets/images/hotel_sunset_real_6.jpg" alt="Spacious Luxury Heritage Suite with views of Orchha temples" id="roomImg2">
+                        </div>
+                        <div class="showcase-text" id="roomText2">
+                            <span class="showcase-tag" id="roomTag2">Premium Splendor</span>
+                            <h2 class="showcase-h3" id="roomH3_2" style="font-size: 2.4rem; margin-bottom: 1.5rem;">Luxury Heritage Suite</h2>
+                            <p class="showcase-p" id="roomP2" style="margin-bottom: 1.5rem;">
+                                Elevate your stay in our bespoke Heritage Suite, reflecting traditional Bundelkhand architectural layouts. Featuring majestic stone arch details, premium fabrics, spacious seating, a private dressing area, and French windows that frame breathtaking morning views of Orchha's temple spires.
+                            </p>
+                            
+                            <ul style="list-style: none; margin-bottom: 2rem; display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; font-size: 0.85rem;" id="roomAmenities2">
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: var(--color-gold);">&#10003;</span> In-room workspace</li>
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: var(--color-gold);">&#10003;</span> Super King Size Bed</li>
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: var(--color-gold);">&#10003;</span> Panoramic temple views</li>
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: var(--color-gold);">&#10003;</span> Flat-screen Cable TV</li>
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: var(--color-gold);">&#10003;</span> Premium tea/coffee maker</li>
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: var(--color-gold);">&#10003;</span> Complimentary bottled water</li>
+                            </ul>
+                            
+                            <div style="display: flex; align-items: center; justify-content: space-between; border-top: 1px solid rgba(0,0,0,0.08); padding-top: 1.5rem;" id="roomBooking2">
+                                <span style="font-family: var(--font-heading); font-size: 1.6rem; color: var(--color-gold);" id="roomPrice2">INR 3,800 <span style="font-size: 0.85rem; font-family: var(--font-body); color: var(--text-muted-dark);">/ night</span></span>
+                                <a href="contact.html" class="btn btn-primary" id="roomBtn2">Reserve Suite</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Room 3: Spacious Family Suite -->
+                    <div class="showcase-row reveal" id="roomRow3">
+                        <div class="showcase-media" id="roomMedia3" style="aspect-ratio: 4/3;">
+                            <img src="assets/images/hotel_sunset_real_5.jpg" alt="Spacious double bed and twin bedding Family Suite at Hotel Sunset" id="roomImg3">
+                        </div>
+                        <div class="showcase-text" id="roomText3">
+                            <span class="showcase-tag" id="roomTag3">Family Sanctuary</span>
+                            <h2 class="showcase-h3" id="roomH3_3" style="font-size: 2.4rem; margin-bottom: 1.5rem;">Spacious Family Suite</h2>
+                            <p class="showcase-p" id="roomP3" style="margin-bottom: 1.5rem;">
+                                The ideal configuration for families and travel groups. The Family Suite offers multiple double-bedding spaces, spacious layouts for children's activities, private wardrobe fittings, large windows facing Lakshmi Temple road, and premium personalized room service care.
+                            </p>
+                            
+                            <ul style="list-style: none; margin-bottom: 2rem; display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; font-size: 0.85rem;" id="roomAmenities3">
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: var(--color-gold);">&#10003;</span> Two Large Double Beds</li>
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: var(--color-gold);">&#10003;</span> Room Capacity: 4 adults</li>
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: var(--color-gold);">&#10003;</span> Premium AC & heating</li>
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: var(--color-gold);">&#10003;</span> Separate seating area</li>
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: var(--color-gold);">&#10003;</span> Safe locker storage</li>
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: var(--color-gold);">&#10003;</span> 24h room service access</li>
+                            </ul>
+                            
+                            <div style="display: flex; align-items: center; justify-content: space-between; border-top: 1px solid rgba(0,0,0,0.08); padding-top: 1.5rem;" id="roomBooking3">
+                                <span style="font-family: var(--font-heading); font-size: 1.6rem; color: var(--color-gold);" id="roomPrice3">INR 4,500 <span style="font-size: 0.85rem; font-family: var(--font-body); color: var(--text-muted-dark);">/ night</span></span>
+                                <a href="contact.html" class="btn btn-primary" id="roomBtn3">Reserve Suite</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="roomsFooter">
+        <div class="container" id="roomsFooterContainer">
+            <div class="footer-top" id="roomsFooterTop">
+                <div class="footer-col-brand" id="roomsFooterBrand">
+                    <div class="footer-logo" id="roomsFooterLogo">Sunset</div>
+                    <p class="footer-tagline" id="roomsFooterTagline">
+                        A serene sanctuary of comfort, heritage, and genuine hospitality in the heart of Orchha.
+                    </p>
+                </div>
+                <div class="footer-col-links" id="roomsFooterLinks">
+                    <h4 class="footer-col-title" id="roomsFooterLinksTitle">Explore</h4>
+                    <ul class="footer-links-list" id="roomsFooterLinksList">
+                        <li><a href="index.html" id="roomsFooterHomeLink">Home</a></li>
+                        <li><a href="rooms.html" id="roomsFooterRoomsLink">Rooms & Suites</a></li>
+                        <li><a href="dining.html" id="roomsFooterDiningLink">Rooftop Dining</a></li>
+                        <li><a href="gallery.html" id="roomsFooterGalleryLink">Gallery</a></li>
+                        <li><a href="contact.html" id="roomsFooterContactLink">Contact & Bookings</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col-links" id="roomsFooterContact">
+                    <h4 class="footer-col-title" id="roomsFooterContactTitle">Location</h4>
+                    <ul class="footer-links-list" id="roomsFooterContactList">
+                        <li id="roomsFooterAddress">Behind Ram Raja Temple,<br>Orchha, Madhya Pradesh, 472246</li>
+                        <li><a href="tel:08069266023" id="roomsFooterPhone">Tel: 08069266023</a></li>
+                        <li><a href="mailto:info@hotelsunsetorchha.com" id="roomsFooterEmail">info@hotelsunsetorchha.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom" id="roomsFooterBottom">
+                <p id="roomsFooterCopyright">&copy; 2026 Hotel Sunset Orchha. All rights reserved.</p>
+                <p id="roomsFooterDesigner">Designed in the Spirit of Hirsch Bedner Associates</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

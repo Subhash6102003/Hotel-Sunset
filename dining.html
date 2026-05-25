@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooftop Dining | Hotel Sunset Orchha</title>
+    <meta name="description" content="Savor authentic Bundelkhandi and international cuisines at our rooftop restaurant. Overlooking the spectacular illuminated temples of Orchha.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="diningCustomCursor"></div>
+    <div class="custom-cursor-outline" id="diningCustomCursorOutline"></div>
+
+    <!-- Transition Screen Overlay -->
+    <div class="transition-overlay" id="diningTransitionOverlay"></div>
+
+    <!-- Header Navigation -->
+    <header id="diningHeader">
+        <a href="index.html" class="logo" id="diningLogoLink">Sunset</a>
+        <nav id="diningNavigation">
+            <ul class="nav-links" id="diningNavLinks">
+                <li><a href="index.html" id="diningNavHome">Home</a></li>
+                <li><a href="rooms.html" id="diningNavRooms">Rooms</a></li>
+                <li><a href="dining.html" class="active" id="diningNavDining">Dining</a></li>
+                <li><a href="gallery.html" id="diningNavGallery">Gallery</a></li>
+                <li><a href="contact.html" id="diningNavContact">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="mobile-nav-toggle" aria-label="Toggle menu" id="diningMobileToggle">
+            <span class="burger-line" id="diningBurgerLine1"></span>
+            <span class="burger-line" id="diningBurgerLine2"></span>
+            <span class="burger-line" id="diningBurgerLine3"></span>
+        </button>
+    </header>
+
+    <!-- Main Content -->
+    <main id="diningMain">
+        
+        <!-- Header Banner Section -->
+        <section class="section-dark" style="padding-top: 12rem; padding-bottom: 6rem; background-image: linear-gradient(to bottom, rgba(13,13,13,0.75), rgba(13,13,13,0.95)), url('assets/images/hotel_sunset_dining.png'); background-size: cover; background-position: center;" id="diningHeroSection">
+            <div class="container" id="diningHeroContainer">
+                <div class="section-header reveal" id="diningHeroHeader" style="margin-bottom: 0;">
+                    <span class="section-subtitle" id="diningHeroSub">Gastronomy</span>
+                    <h1 class="section-title" id="diningHeroTitle" style="font-size: 4rem;">Rooftop Dining</h1>
+                </div>
+            </div>
+        </section>
+
+        <!-- Culinary narrative -->
+        <section class="section-light" id="diningNarrativeSection">
+            <div class="container" id="diningNarrativeContainer">
+                <div class="narrative-content reveal" id="diningNarrativeReveal">
+                    <span class="section-subtitle" id="diningNarrativeSub">Ambiance</span>
+                    <h2 class="narrative-text" id="diningNarrativeHeader" style="font-size: 2rem;">
+                        "An elevated dining experience overlooking Orchha's crown jewels under the starry sky."
+                    </h2>
+                    <p class="narrative-detail" id="diningNarrativeDetail">
+                        Perched on the highest vantage point of Hotel Sunset, our rooftop lounge presents a sensory journey. With uninterrupted views of the towering spires of Chaturbhuj Temple and the sacred domes of Ram Raja Temple, dinner becomes a cultural spectacle. The breeze from the nearby Betwa River, the flicker of candlelight, and the scent of freshly ground Indian spices create a dining atmosphere second to none.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Curated Menu Showcase -->
+        <section class="section-dark" id="menuShowcaseSection">
+            <div class="container" id="menuContainer">
+                <div class="section-header reveal" id="menuHeader">
+                    <span class="section-subtitle" id="menuSub">The Culinary Card</span>
+                    <h2 class="section-title" id="menuTitle">Curated Menus</h2>
+                </div>
+
+                <div class="menu-layout reveal" id="menuItemsGrid">
+                    
+                    <!-- Left Column: Local Specialties & Indian Classics -->
+                    <div class="menu-column" id="menuColLeft">
+                        
+                        <!-- Section 1: Bundelkhandi Specialties -->
+                        <div class="menu-section" id="menuSectionBundel">
+                            <h3 class="menu-section-title" id="menuTitleBundel">Bundelkhandi Heritage</h3>
+                            
+                            <div class="menu-item" id="menuItemBundel1">
+                                <div class="menu-item-left">
+                                    <h4 class="menu-item-name" id="nameBundel1">Bundeli Aloo Dum</h4>
+                                    <p class="menu-item-desc" id="descBundel1">Slow-cooked baby potatoes in a rich, tangy gravy of sesame, peanuts, and locally sourced whole spices.</p>
+                                </div>
+                                <div class="menu-item-right" id="priceBundel1">INR 280</div>
+                            </div>
+
+                            <div class="menu-item" id="menuItemBundel2">
+                                <div class="menu-item-left">
+                                    <h4 class="menu-item-name" id="nameBundel2">Orchha Kadhi</h4>
+                                    <p class="menu-item-desc" id="descBundel2">Tangy buttermilk curry with spiced gram flour dumplings, tempered with curry leaves and mustard seeds.</p>
+                                </div>
+                                <div class="menu-item-right" id="priceBundel2">INR 240</div>
+                            </div>
+
+                            <div class="menu-item" id="menuItemBundel3">
+                                <div class="menu-item-left">
+                                    <h4 class="menu-item-name" id="nameBundel3">Bhadariya Ki Kheer</h4>
+                                    <p class="menu-item-desc" id="descBundel3">A heritage dessert made from slow-reduced milk, aromatic basmati rice, saffron, and crushed dry fruits.</p>
+                                </div>
+                                <div class="menu-item-right" id="priceBundel3">INR 180</div>
+                            </div>
+                        </div>
+
+                        <!-- Section 2: Indian Standards -->
+                        <div class="menu-section" id="menuSectionIndian">
+                            <h3 class="menu-section-title" id="menuTitleIndian">Classic Indian</h3>
+                            
+                            <div class="menu-item" id="menuItemIndian1">
+                                <div class="menu-item-left">
+                                    <h4 class="menu-item-name" id="nameIndian1">Paneer Tikka Butter Masala</h4>
+                                    <p class="menu-item-desc" id="descIndian1">Tandoor-roasted cottage cheese cubes cooked in a velvety tomato and cashew cream gravy.</p>
+                                </div>
+                                <div class="menu-item-right" id="priceIndian1">INR 340</div>
+                            </div>
+
+                            <div class="menu-item" id="menuItemIndian2">
+                                <div class="menu-item-left">
+                                    <h4 class="menu-item-name" id="nameIndian2">Dal Tadka Double Double</h4>
+                                    <p class="menu-item-desc" id="descIndian2">Yellow lentils cooked with garlic, tomatoes, and red chilies, double tempered with pure cow ghee.</p>
+                                </div>
+                                <div class="menu-item-right" id="priceIndian2">INR 220</div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Right Column: Continental & Refreshments -->
+                    <div class="menu-column" id="menuColRight">
+                        
+                        <!-- Section 3: Continental -->
+                        <div class="menu-section" id="menuSectionCont">
+                            <h3 class="menu-section-title" id="menuTitleCont">Continental Selection</h3>
+                            
+                            <div class="menu-item" id="menuItemCont1">
+                                <div class="menu-item-left">
+                                    <h4 class="menu-item-name" id="nameCont1">Heritage Garden Salad</h4>
+                                    <p class="menu-item-desc" id="descCont1">Crisp locally grown organic lettuce, cucumbers, cherry tomatoes, and olives tossed in lemon-herb dressing.</p>
+                                </div>
+                                <div class="menu-item-right" id="priceCont1">INR 190</div>
+                            </div>
+
+                            <div class="menu-item" id="menuItemCont2">
+                                <div class="menu-item-left">
+                                    <h4 class="menu-item-name" id="nameCont2">Penne Alfredo with Mushrooms</h4>
+                                    <p class="menu-item-desc" id="descCont2">Pasta cooked in a creamy white cheese sauce with wild mushrooms and Italian herbs, served with garlic toast.</p>
+                                </div>
+                                <div class="menu-item-right" id="priceCont2">INR 320</div>
+                            </div>
+                        </div>
+
+                        <!-- Section 4: Refreshments -->
+                        <div class="menu-section" id="menuSectionDrinks">
+                            <h3 class="menu-section-title" id="menuTitleDrinks">Sunset Refreshments</h3>
+                            
+                            <div class="menu-item" id="menuItemDrinks1">
+                                <div class="menu-item-left">
+                                    <h4 class="menu-item-name" id="nameDrinks1">Bundeli Masala Lassi</h4>
+                                    <p class="menu-item-desc" id="descDrinks1">Thick churned sweet yogurt flavored with green cardamom, saffron threads, and rose petals.</p>
+                                </div>
+                                <div class="menu-item-right" id="priceDrinks1">INR 110</div>
+                            </div>
+
+                            <div class="menu-item" id="menuItemDrinks2">
+                                <div class="menu-item-left">
+                                    <h4 class="menu-item-name" id="nameDrinks2">Sunset Ginger-Lemon Fizz</h4>
+                                    <p class="menu-item-desc" id="descDrinks2">Refreshing mocktail with fresh ginger juice, lemon juice, mint sprigs, and soda water.</p>
+                                </div>
+                                <div class="menu-item-right" id="priceDrinks2">INR 150</div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Ambiance and Food Images Gallery -->
+        <section class="section-light" id="diningGallerySection">
+            <div class="container" id="diningGalleryContainer">
+                <div class="section-header reveal" id="diningGalleryHeader">
+                    <span class="section-subtitle" id="diningGallerySub">Visuals</span>
+                    <h2 class="section-title" id="diningGalleryTitle">Dining Ambiance</h2>
+                </div>
+                
+                <div class="grid-3 reveal reveal-delay-1" id="diningGalleryGrid">
+                    <div style="overflow: hidden; height: 300px; border: 1px solid rgba(0,0,0,0.05);" id="diningImgWrapper1">
+                        <img src="assets/images/hotel_sunset_real_7.jpg" alt="Dining area layout at Hotel Sunset Orchha" style="width: 100%; height: 100%; object-fit: cover; transition: var(--transition-slow);" onmouseenter="this.style.transform='scale(1.08)'" onmouseleave="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="overflow: hidden; height: 300px; border: 1px solid rgba(0,0,0,0.05);" id="diningImgWrapper2">
+                        <img src="assets/images/hotel_sunset_real_8.jpg" alt="Traditional table setup and service" style="width: 100%; height: 100%; object-fit: cover; transition: var(--transition-slow);" onmouseenter="this.style.transform='scale(1.08)'" onmouseleave="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="overflow: hidden; height: 300px; border: 1px solid rgba(0,0,0,0.05);" id="diningImgWrapper3">
+                        <img src="assets/images/hotel_sunset_real_9.jpg" alt="Delightful food presentation at rooftop dining" style="width: 100%; height: 100%; object-fit: cover; transition: var(--transition-slow);" onmouseenter="this.style.transform='scale(1.08)'" onmouseleave="this.style.transform='scale(1)'">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="diningFooter">
+        <div class="container" id="diningFooterContainer">
+            <div class="footer-top" id="diningFooterTop">
+                <div class="footer-col-brand" id="diningFooterBrand">
+                    <div class="footer-logo" id="diningFooterLogo">Sunset</div>
+                    <p class="footer-tagline" id="diningFooterTagline">
+                        A serene sanctuary of comfort, heritage, and genuine hospitality in the heart of Orchha.
+                    </p>
+                </div>
+                <div class="footer-col-links" id="diningFooterLinks">
+                    <h4 class="footer-col-title" id="diningFooterLinksTitle">Explore</h4>
+                    <ul class="footer-links-list" id="diningFooterLinksList">
+                        <li><a href="index.html" id="diningFooterHomeLink">Home</a></li>
+                        <li><a href="rooms.html" id="diningFooterRoomsLink">Rooms & Suites</a></li>
+                        <li><a href="dining.html" id="diningFooterDiningLink">Rooftop Dining</a></li>
+                        <li><a href="gallery.html" id="diningFooterGalleryLink">Gallery</a></li>
+                        <li><a href="contact.html" id="diningFooterContactLink">Contact & Bookings</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col-links" id="diningFooterContact">
+                    <h4 class="footer-col-title" id="diningFooterContactTitle">Location</h4>
+                    <ul class="footer-links-list" id="diningFooterContactList">
+                        <li id="diningFooterAddress">Behind Ram Raja Temple,<br>Orchha, Madhya Pradesh, 472246</li>
+                        <li><a href="tel:08069266023" id="diningFooterPhone">Tel: 08069266023</a></li>
+                        <li><a href="mailto:info@hotelsunsetorchha.com" id="diningFooterEmail">info@hotelsunsetorchha.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom" id="diningFooterBottom">
+                <p id="diningFooterCopyright">&copy; 2026 Hotel Sunset Orchha. All rights reserved.</p>
+                <p id="diningFooterDesigner">Designed in the Spirit of Hirsch Bedner Associates</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Hotel Sunset Orchha</title>
+    <meta name="description" content="View authentic photos of Hotel Sunset in Orchha. Explore our rooms, rooftop dining area, and stunning views of the surrounding historic temples and palaces.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="galleryCustomCursor"></div>
+    <div class="custom-cursor-outline" id="galleryCustomCursorOutline"></div>
+
+    <!-- Transition Screen Overlay -->
+    <div class="transition-overlay" id="galleryTransitionOverlay"></div>
+
+    <!-- Header Navigation -->
+    <header id="galleryHeader">
+        <a href="index.html" class="logo" id="galleryLogoLink">Sunset</a>
+        <nav id="galleryNavigation">
+            <ul class="nav-links" id="galleryNavLinks">
+                <li><a href="index.html" id="galleryNavHome">Home</a></li>
+                <li><a href="rooms.html" id="galleryNavRooms">Rooms</a></li>
+                <li><a href="dining.html" id="galleryNavDining">Dining</a></li>
+                <li><a href="gallery.html" class="active" id="galleryNavGallery">Gallery</a></li>
+                <li><a href="contact.html" id="galleryNavContact">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="mobile-nav-toggle" aria-label="Toggle menu" id="galleryMobileToggle">
+            <span class="burger-line" id="galleryBurgerLine1"></span>
+            <span class="burger-line" id="galleryBurgerLine2"></span>
+            <span class="burger-line" id="galleryBurgerLine3"></span>
+        </button>
+    </header>
+
+    <!-- Main Content -->
+    <main id="galleryMain">
+        
+        <!-- Header Banner Section -->
+        <section class="section-dark" style="padding-top: 12rem; padding-bottom: 6rem; background-image: linear-gradient(to bottom, rgba(13,13,13,0.8), rgba(13,13,13,0.95)), url('assets/images/hotel_sunset_real_4.jpg'); background-size: cover; background-position: center;" id="galleryHeroSection">
+            <div class="container" id="galleryHeroContainer">
+                <div class="section-header reveal" id="galleryHeroHeader" style="margin-bottom: 0;">
+                    <span class="section-subtitle" id="galleryHeroSub">Portfolios</span>
+                    <h1 class="section-title" id="galleryHeroTitle" style="font-size: 4rem;">The Visual Story</h1>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filterable Masonry Grid Section -->
+        <section class="section-light" id="galleryGridSection">
+            <div class="container" id="galleryGridContainer">
+                
+                <!-- Category Filter Buttons -->
+                <ul class="gallery-filters reveal" id="galleryFiltersList">
+                    <li><button class="filter-btn active" data-filter="all" id="filterAll">All Work</button></li>
+                    <li><button class="filter-btn" data-filter="rooms" id="filterRooms">Rooms & Suites</button></li>
+                    <li><button class="filter-btn" data-filter="dining" id="filterDining">Gastronomy</button></li>
+                    <li><button class="filter-btn" data-filter="heritage" id="filterHeritage">Heritage & Views</button></li>
+                </ul>
+
+                <!-- Masonry Grid -->
+                <div class="gallery-grid reveal reveal-delay-1" id="galleryGrid">
+                    
+                    <!-- Item 1 (Premium Hero) -->
+                    <div class="gallery-item" data-category="heritage" id="galleryItem1">
+                        <img src="assets/images/hotel_sunset_hero.png" alt="Rooftop Sunset Lounge with temple views">
+                        <div class="gallery-overlay">
+                            <span class="gallery-cat">Heritage & Views</span>
+                            <h3 class="gallery-title">Rooftop Sunset Lounge</h3>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 (Real Room) -->
+                    <div class="gallery-item" data-category="rooms" id="galleryItem2">
+                        <img src="assets/images/hotel_sunset_real_6.jpg" alt="Deluxe Heritage Room spacious layout">
+                        <div class="gallery-overlay">
+                            <span class="gallery-cat">Rooms & Suites</span>
+                            <h3 class="gallery-title">Deluxe Heritage Room</h3>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 (Real Heritage) -->
+                    <div class="gallery-item" data-category="heritage" id="galleryItem3">
+                        <img src="assets/images/hotel_sunset_real_1.jpg" alt="Historic Bundelkhand towers nearby">
+                        <div class="gallery-overlay">
+                            <span class="gallery-cat">Heritage & Views</span>
+                            <h3 class="gallery-title">Bundelkhand Towers View</h3>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 (Real Dining) -->
+                    <div class="gallery-item" data-category="dining" id="galleryItem4">
+                        <img src="assets/images/hotel_sunset_real_7.jpg" alt="Rooftop dining restaurant setting">
+                        <div class="gallery-overlay">
+                            <span class="gallery-cat">Gastronomy</span>
+                            <h3 class="gallery-title">Rooftop Dining Table</h3>
+                        </div>
+                    </div>
+
+                    <!-- Item 5 (Premium Suite) -->
+                    <div class="gallery-item" data-category="rooms" id="galleryItem5">
+                        <img src="assets/images/hotel_sunset_suite.png" alt="Heritage Suite rendering interior">
+                        <div class="gallery-overlay">
+                            <span class="gallery-cat">Rooms & Suites</span>
+                            <h3 class="gallery-title">Traditional Sanctuary Suite</h3>
+                        </div>
+                    </div>
+
+                    <!-- Item 6 (Real Heritage) -->
+                    <div class="gallery-item" data-category="heritage" id="galleryItem6">
+                        <img src="assets/images/hotel_sunset_real_2.jpg" alt="Traditional stone arches corridors">
+                        <div class="gallery-overlay">
+                            <span class="gallery-cat">Heritage & Views</span>
+                            <h3 class="gallery-title">Historic Arched Corridor</h3>
+                        </div>
+                    </div>
+
+                    <!-- Item 7 (Real Dining) -->
+                    <div class="gallery-item" data-category="dining" id="galleryItem7">
+                        <img src="assets/images/hotel_sunset_real_8.jpg" alt="Authentic local dessert service">
+                        <div class="gallery-overlay">
+                            <span class="gallery-cat">Gastronomy</span>
+                            <h3 class="gallery-title">Traditional Desserts</h3>
+                        </div>
+                    </div>
+
+                    <!-- Item 8 (Real Room) -->
+                    <div class="gallery-item" data-category="rooms" id="galleryItem8">
+                        <img src="assets/images/hotel_sunset_real_3.jpg" alt="Cozy Deluxe AC room double bedding">
+                        <div class="gallery-overlay">
+                            <span class="gallery-cat">Rooms & Suites</span>
+                            <h3 class="gallery-title">Cozy Deluxe AC Double</h3>
+                        </div>
+                    </div>
+
+                    <!-- Item 9 (Real Heritage) -->
+                    <div class="gallery-item" data-category="heritage" id="galleryItem9">
+                        <img src="assets/images/hotel_sunset_real_4.jpg" alt="Sunset terrace view of Ram Raja Temple">
+                        <div class="gallery-overlay">
+                            <span class="gallery-cat">Heritage & Views</span>
+                            <h3 class="gallery-title">Ram Raja Temple view</h3>
+                        </div>
+                    </div>
+
+                    <!-- Item 10 (Premium Dining) -->
+                    <div class="gallery-item" data-category="dining" id="galleryItem10">
+                        <img src="assets/images/hotel_sunset_dining.png" alt="Rooftop fine dining dinner setup">
+                        <div class="gallery-overlay">
+                            <span class="gallery-cat">Gastronomy</span>
+                            <h3 class="gallery-title">Rooftop Fine Dining</h3>
+                        </div>
+                    </div>
+
+                    <!-- Item 11 (Real Dining) -->
+                    <div class="gallery-item" data-category="dining" id="galleryItem11">
+                        <img src="assets/images/hotel_sunset_real_9.jpg" alt="Delectable local thali food spread">
+                        <div class="gallery-overlay">
+                            <span class="gallery-cat">Gastronomy</span>
+                            <h3 class="gallery-title">Authentic Thali Spread</h3>
+                        </div>
+                    </div>
+
+                    <!-- Item 12 (Real Room) -->
+                    <div class="gallery-item" data-category="rooms" id="galleryItem12">
+                        <img src="assets/images/hotel_sunset_real_5.jpg" alt="Spacious twin bedding Family room space">
+                        <div class="gallery-overlay">
+                            <span class="gallery-cat">Rooms & Suites</span>
+                            <h3 class="gallery-title">Spacious Family Room</h3>
+                        </div>
+                    </div>
+
+                    <!-- Item 13 (Real Heritage) -->
+                    <div class="gallery-item" data-category="heritage" id="galleryItem13">
+                        <img src="assets/images/hotel_sunset_real_10.jpg" alt="Traditional carved wood details">
+                        <div class="gallery-overlay">
+                            <span class="gallery-cat">Heritage & Views</span>
+                            <h3 class="gallery-title">Wood Carving Art</h3>
+                        </div>
+                    </div>
+
+                    <!-- Item 14 (Real Room) -->
+                    <div class="gallery-item" data-category="rooms" id="galleryItem14">
+                        <img src="assets/images/hotel_sunset_real_11.jpg" alt="Elegant room table setup and accents">
+                        <div class="gallery-overlay">
+                            <span class="gallery-cat">Rooms & Suites</span>
+                            <h3 class="gallery-title">Suite Interior Detail</h3>
+                        </div>
+                    </div>
+
+                    <!-- Item 15 (Real Heritage) -->
+                    <div class="gallery-item" data-category="heritage" id="galleryItem15">
+                        <img src="assets/images/hotel_sunset_real_12.jpg" alt="Distant palace ruins and foliage">
+                        <div class="gallery-overlay">
+                            <span class="gallery-cat">Heritage & Views</span>
+                            <h3 class="gallery-title">Palace Ruins Vista</h3>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox Modal -->
+        <div class="lightbox" id="galleryLightbox">
+            <button class="lightbox-close" aria-label="Close lightbox" id="lightboxCloseButton">&times;</button>
+            <button class="lightbox-prev" aria-label="Previous image" id="lightboxPrevButton">&#10094;</button>
+            <div class="lightbox-content" id="lightboxContentContainer">
+                <img src="" alt="" class="lightbox-img" id="lightboxImgDisplay">
+                <div class="lightbox-caption" id="lightboxCaptionDisplay"></div>
+            </div>
+            <button class="lightbox-next" aria-label="Next image" id="lightboxNextButton">&#10095;</button>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="galleryFooter">
+        <div class="container" id="galleryFooterContainer">
+            <div class="footer-top" id="galleryFooterTop">
+                <div class="footer-col-brand" id="galleryFooterBrand">
+                    <div class="footer-logo" id="galleryFooterLogo">Sunset</div>
+                    <p class="footer-tagline" id="galleryFooterTagline">
+                        A serene sanctuary of comfort, heritage, and genuine hospitality in the heart of Orchha.
+                    </p>
+                </div>
+                <div class="footer-col-links" id="galleryFooterLinks">
+                    <h4 class="footer-col-title" id="galleryFooterLinksTitle">Explore</h4>
+                    <ul class="footer-links-list" id="galleryFooterLinksList">
+                        <li><a href="index.html" id="galleryFooterHomeLink">Home</a></li>
+                        <li><a href="rooms.html" id="galleryFooterRoomsLink">Rooms & Suites</a></li>
+                        <li><a href="dining.html" id="galleryFooterDiningLink">Rooftop Dining</a></li>
+                        <li><a href="gallery.html" id="galleryFooterGalleryLink">Gallery</a></li>
+                        <li><a href="contact.html" id="galleryFooterContactLink">Contact & Bookings</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col-links" id="galleryFooterContact">
+                    <h4 class="footer-col-title" id="galleryFooterContactTitle">Location</h4>
+                    <ul class="footer-links-list" id="galleryFooterContactList">
+                        <li id="galleryFooterAddress">Behind Ram Raja Temple,<br>Orchha, Madhya Pradesh, 472246</li>
+                        <li><a href="tel:08069266023" id="galleryFooterPhone">Tel: 08069266023</a></li>
+                        <li><a href="mailto:info@hotelsunsetorchha.com" id="galleryFooterEmail">info@hotelsunsetorchha.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom" id="galleryFooterBottom">
+                <p id="galleryFooterCopyright">&copy; 2026 Hotel Sunset Orchha. All rights reserved.</p>
+                <p id="galleryFooterDesigner">Designed in the Spirit of Hirsch Bedner Associates</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

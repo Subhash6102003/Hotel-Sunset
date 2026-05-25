@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Sunset | Luxury Heritage Hotel in Orchha, Madhya Pradesh</title>
+    <meta name="description" content="Experience boutique luxury at Hotel Sunset in historic Orchha. Situated behind Ram Raja Temple, featuring elegant rooms, rooftop views of historic temples, and exquisite local hospitality.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="mainCustomCursor"></div>
+    <div class="custom-cursor-outline" id="mainCustomCursorOutline"></div>
+
+    <!-- Transition Screen Overlay -->
+    <div class="transition-overlay" id="homepageTransitionOverlay"></div>
+
+    <!-- Header Navigation -->
+    <header id="mainHeader">
+        <a href="index.html" class="logo" id="headerLogoLink">Sunset</a>
+        <nav id="headerNavigation">
+            <ul class="nav-links" id="mainNavLinks">
+                <li><a href="index.html" class="active" id="navHome">Home</a></li>
+                <li><a href="rooms.html" id="navRooms">Rooms</a></li>
+                <li><a href="dining.html" id="navDining">Dining</a></li>
+                <li><a href="gallery.html" id="navGallery">Gallery</a></li>
+                <li><a href="contact.html" id="navContact">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="mobile-nav-toggle" aria-label="Toggle menu" id="mobileNavToggleButton">
+            <span class="burger-line" id="burgerLine1"></span>
+            <span class="burger-line" id="burgerLine2"></span>
+            <span class="burger-line" id="burgerLine3"></span>
+        </button>
+    </header>
+
+    <!-- Main Content -->
+    <main id="homepageMain">
+        
+        <!-- Hero Section Slider -->
+        <section class="hero-slider" id="heroSliderSection">
+            <!-- Slide 1 (Generated Premium) -->
+            <div class="slide active" id="heroSlide1">
+                <img src="assets/images/hotel_sunset_hero.png" alt="Rooftop Sunset Lounge of Hotel Sunset overlooking Orchha temples" class="slide-img" id="heroSlideImg1">
+                <div class="slide-overlay" id="heroSlideOverlay1">
+                    <h1 class="hero-title" id="heroMainTitle1">Hotel Sunset</h1>
+                    <p class="hero-subtitle" id="heroSubtitleText1">A Sanctuary of Heritage & Quiet Luxury</p>
+                    <div class="hero-btn" id="heroBtnContainer1">
+                        <a href="rooms.html" class="btn btn-primary" id="heroRoomsBtn1">Explore Accommodations</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 (Real Photo) -->
+            <div class="slide" id="heroSlide2">
+                <img src="assets/images/hotel_sunset_real_1.jpg" alt="Majestic historic architecture of Orchha views" class="slide-img" id="heroSlideImg2">
+                <div class="slide-overlay" id="heroSlideOverlay2">
+                    <h2 class="hero-title" id="heroMainTitle2">Orchha's Majestic Heart</h2>
+                    <p class="hero-subtitle" id="heroSubtitleText2">Steps Away From the Sacred Ram Raja Temple</p>
+                    <div class="hero-btn" id="heroBtnContainer2">
+                        <a href="contact.html" class="btn btn-primary" id="heroRoomsBtn2">Reserve Your Stay</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 (Real Photo) -->
+            <div class="slide" id="heroSlide3">
+                <img src="assets/images/hotel_sunset_real_4.jpg" alt="Comfortable seating area and local landmarks" class="slide-img" id="heroSlideImg3">
+                <div class="slide-overlay" id="heroSlideOverlay3">
+                    <h2 class="hero-title" id="heroMainTitle3">Genuine Indian Hospitality</h2>
+                    <p class="hero-subtitle" id="heroSubtitleText3">A Warm, Family-Run Sanctuary</p>
+                    <div class="hero-btn" id="heroBtnContainer3">
+                        <a href="gallery.html" class="btn btn-primary" id="heroRoomsBtn3">View The Gallery</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slider Dots -->
+            <div class="slider-dots" id="heroSliderDots">
+                <button class="dot active" aria-label="Slide 1" id="sliderDot1"></button>
+                <button class="dot" aria-label="Slide 2" id="sliderDot2"></button>
+                <button class="dot" aria-label="Slide 3" id="sliderDot3"></button>
+            </div>
+
+            <!-- Scroll Down Indicator -->
+            <div class="scroll-indicator" id="heroScrollIndicator">
+                <span>Scroll</span>
+                <div class="scroll-line" id="scrollLineAnimation"></div>
+            </div>
+        </section>
+
+        <!-- Narrative Section -->
+        <section class="section-light" id="narrativeSection">
+            <div class="container" id="narrativeContainer">
+                <div class="narrative-content reveal" id="narrativeRevealBlock">
+                    <span class="section-subtitle" id="narrativeSub">The Philosophy</span>
+                    <h2 class="narrative-text" id="narrativeMainHeader">
+                        "Giving form to emotion through historic stone, golden sunsets, and deep, quiet hospitality."
+                    </h2>
+                    <p class="narrative-detail" id="narrativeDescriptionText">
+                        Tucked away in the historic enclave of Orchha behind the sacred Ram Raja Temple, Hotel Sunset represents a harmonious convergence of ancient Indian heritage and understated modern luxury. Designed as a personal sanctuary, the property serves as a peaceful retreat for mindful travelers seeking to absorb the spiritual, architectural, and natural splendors of Madhya Pradesh.
+                    </p>
+                    <a href="contact.html" class="btn btn-primary" id="narrativeAboutBtn">Our Story</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Visual Showcases (HBA Style split content) -->
+        <section class="section-dark" id="showcaseSection">
+            <div class="container" id="showcaseContainer">
+                <div class="showcase-block" id="showcaseBlocksWrapper">
+                    
+                    <!-- Row 1: Heritage Spaces -->
+                    <div class="showcase-row reveal" id="showcaseRow1">
+                        <div class="showcase-media" id="showcaseMedia1">
+                            <img src="assets/images/hotel_sunset_suite.png" alt="Luxury heritage suite blending stone columns with contemporary design" id="showcaseImg1">
+                        </div>
+                        <div class="showcase-text" id="showcaseText1">
+                            <span class="showcase-tag" id="showcaseTag1">Crafted Spaces</span>
+                            <h3 class="showcase-h3" id="showcaseH3_1">The Art of Heritage Living</h3>
+                            <p class="showcase-p" id="showcaseP1">
+                                Every corner of Hotel Sunset has been detailed to reflect Orchha's royal Bundela architecture. Handcrafted stone arches, delicate wood carvings, and raw sandstone finishes are offset by soft, luxurious linens, warm brass fixtures, and modern comforts. A visual poetry where history meets serenity.
+                            </p>
+                            <a href="rooms.html" class="btn btn-primary" id="showcaseBtn1">View Suites</a>
+                        </div>
+                    </div>
+
+                    <!-- Row 2: Dining & Temple Views -->
+                    <div class="showcase-row reverse reveal" id="showcaseRow2">
+                        <div class="showcase-media" id="showcaseMedia2">
+                            <img src="assets/images/hotel_sunset_dining.png" alt="Rooftop fine dining table lit by candles overlooking illuminated monuments" id="showcaseImg2">
+                        </div>
+                        <div class="showcase-text" id="showcaseText2">
+                            <span class="showcase-tag" id="showcaseTag2">Culinary Journey</span>
+                            <h3 class="showcase-h3" id="showcaseH3_2">Dine Beneath the Spires</h3>
+                            <p class="showcase-p" id="showcaseP2">
+                                Rise above the ordinary at our panoramic rooftop lounge. As twilight turns the sky into shades of crimson and violet, look out upon the majestic silhouettes of the Ram Raja and Chaturbhuj temples. Savor authentic local Bundelkhandi delicacies and curated international dishes under a canopy of stars.
+                            </p>
+                            <a href="dining.html" class="btn btn-primary" id="showcaseBtn2">Explore Menu</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Accommodations Grid -->
+        <section class="section-light" id="featuredRoomsSection">
+            <div class="container" id="featuredRoomsContainer">
+                <div class="section-header reveal" id="featuredRoomsHeader">
+                    <span class="section-subtitle" id="featuredRoomsSub">Sanctuaries</span>
+                    <h2 class="section-title" id="featuredRoomsTitle">Featured Suites</h2>
+                </div>
+                
+                <div class="grid-2 reveal reveal-delay-1" id="featuredRoomsGrid">
+                    <!-- Suite 1 -->
+                    <article class="room-card" id="featuredRoomCard1">
+                        <div class="room-img-container" id="featuredRoomImgContainer1">
+                            <img src="assets/images/hotel_sunset_real_6.jpg" alt="Spacious interior bedroom with clean modern layout at Hotel Sunset" id="featuredRoomImg1">
+                        </div>
+                        <div class="room-info" id="featuredRoomInfo1">
+                            <div class="room-specs" id="featuredRoomSpecs1">
+                                <span id="roomSpecAir1">Air Conditioned</span>
+                                <span id="roomSpecWifi1">Free High-Speed Wi-Fi</span>
+                            </div>
+                            <h3 class="room-title" id="featuredRoomTitle1">Heritage Deluxe Suite</h3>
+                            <p class="room-desc" id="featuredRoomDesc1">
+                                Generously proportioned with king bedding, traditional block-printed wall tapestries, and a private stone balcony offering panoramic views of the Orchha village life and temples.
+                            </p>
+                            <div class="room-footer" id="featuredRoomFooter1">
+                                <span class="room-price" id="featuredRoomPrice1">INR 3,500 / night</span>
+                                <a href="contact.html" class="room-link" id="featuredRoomLink1">Book Suite &rarr;</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Suite 2 -->
+                    <article class="room-card" id="featuredRoomCard2">
+                        <div class="room-img-container" id="featuredRoomImgContainer2">
+                            <img src="assets/images/hotel_sunset_real_5.jpg" alt="Comfortable and cozy double bedroom setup at Hotel Sunset" id="featuredRoomImg2">
+                        </div>
+                        <div class="room-info" id="featuredRoomInfo2">
+                            <div class="room-specs" id="featuredRoomSpecs2">
+                                <span id="roomSpecAir2">Air Conditioned</span>
+                                <span id="roomSpecFamily2">Family Friendly</span>
+                            </div>
+                            <h3 class="room-title" id="featuredRoomTitle2">Sunset Sanctuary Suite</h3>
+                            <p class="room-desc" id="featuredRoomDesc2">
+                                Designed specifically for peaceful contemplation. Featuring expansive layouts, comfortable reading corners, premium wooden floors, and direct sunset orientation.
+                            </p>
+                            <div class="room-footer" id="featuredRoomFooter2">
+                                <span class="room-price" id="featuredRoomPrice2">INR 4,200 / night</span>
+                                <a href="contact.html" class="room-link" id="featuredRoomLink2">Book Suite &rarr;</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="mainFooter">
+        <div class="container" id="footerContainer">
+            <div class="footer-top" id="footerTopSection">
+                <div class="footer-col-brand" id="footerBrandColumn">
+                    <div class="footer-logo" id="footerLogo">Sunset</div>
+                    <p class="footer-tagline" id="footerTaglineText">
+                        A serene sanctuary of comfort, heritage, and genuine hospitality in the heart of Orchha.
+                    </p>
+                </div>
+                <div class="footer-col-links" id="footerQuickLinksColumn">
+                    <h4 class="footer-col-title" id="footerQuickLinksTitle">Explore</h4>
+                    <ul class="footer-links-list" id="footerQuickLinksList">
+                        <li><a href="index.html" id="footerLinkHome">Home</a></li>
+                        <li><a href="rooms.html" id="footerLinkRooms">Rooms & Suites</a></li>
+                        <li><a href="dining.html" id="footerLinkDining">Rooftop Dining</a></li>
+                        <li><a href="gallery.html" id="footerLinkGallery">Gallery</a></li>
+                        <li><a href="contact.html" id="footerLinkContact">Contact & Bookings</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col-links" id="footerContactColumn">
+                    <h4 class="footer-col-title" id="footerContactTitle">Location</h4>
+                    <ul class="footer-links-list" id="footerContactList">
+                        <li id="footerAddressText">Behind Ram Raja Temple,<br>Orchha, Madhya Pradesh, 472246</li>
+                        <li><a href="tel:08069266023" id="footerPhoneLink">Tel: 08069266023</a></li>
+                        <li><a href="mailto:info@hotelsunsetorchha.com" id="footerEmailLink">info@hotelsunsetorchha.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom" id="footerBottomSection">
+                <p id="footerCopyrightText">&copy; 2026 Hotel Sunset Orchha. All rights reserved.</p>
+                <p id="footerDesignerText">Designed in the Spirit of Hirsch Bedner Associates</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
